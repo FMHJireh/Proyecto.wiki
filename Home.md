@@ -1,1 +1,5 @@
- <h2>Integantes: Carlos Sneyder Ballesteros Ruiz - Jireth Silva Medina - Breyner Samuel Cifuentes Gomez</h2>
+Integrantes:
+
+* Carlos Sneyder Ballesteros Ruiz
+* Jireh Silva Medina 
+* Breyner Samuel Cifuentes Gomez
